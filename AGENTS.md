@@ -1,0 +1,3 @@
+# Codex instructions
+
+Develop autonomously on CachyOS and support Windows/Linux. Verify upstream sources and licenses. Start with read-only discovery. Never flash, erase, unlock or change partitions without explicit approval and verified recovery options. Preserve tracking, controllers, guardian, battery and thermal protections. Keep serial numbers, credentials, proprietary firmware and local reports out of Git. Run tests, document limitations, commit verified progress and update PROJECT_STATE.md. Stop only for physical interaction, approvals or genuine blockers. Never claim hardware tests that have not occurred.
